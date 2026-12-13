@@ -1,0 +1,32 @@
+# Node dependencies and package-manager logs
+frontend/node_modules/
+runtime/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+frontend/dist/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Backend
+
+# Python-generated files
+/backend/**/__pycache__/
+/backend/**/*.py[oc]
+/backend/**/build/
+/backend/**/dist/
+/backend/**/wheels/
+/backend/**/*.egg-info
+
+# Virtual environments
+/backend/**/.venv/
+
+# vscode
+/.vscode
